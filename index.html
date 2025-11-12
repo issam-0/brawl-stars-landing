@@ -1,58 +1,360 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Brawl Stars Mod</title>
+  <title>Blox Fruits Mod APK - Unlimited Powers & Free Fruits</title>
+  <meta name="description" content="Download Blox Fruits Mod APK with unlimited powers, free fruits, and exclusive features. Join 100K+ players now!">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
-    body {
+    * {
       margin: 0;
-      font-family: Arial, sans-serif;
-      background: linear-gradient(to bottom, #001f4d, #0059b3);
-      color: white;
-      text-align: center;
       padding: 0;
+      box-sizing: border-box;
     }
-    .container {
-      max-width: 480px;
-      margin: auto;
-      padding: 20px;
+
+    body {
+      font-family: 'Rajdhani', sans-serif;
+      background: #0a0e27;
+      color: #fff;
+      overflow-x: hidden;
     }
-    img {
-      width: 100%;
-      border-radius: 12px;
+
+    .orbitron {
+      font-family: 'Orbitron', sans-serif;
     }
-    h1 {
-      margin-top: 20px;
-      font-size: 28px;
+
+    /* Animated background */
+    .bg-animated {
+      background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 50%, #0a0e27 100%);
+      background-size: 400% 400%;
+      animation: gradientShift 15s ease infinite;
     }
-    p {
-      font-size: 18px;
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
     }
-    .btn {
-      display: inline-block;
-      margin-top: 30px;
-      padding: 15px 30px;
-      background-color: #007bff;
-      color: white;
-      font-size: 18px;
-      border: none;
-      border-radius: 10px;
-      text-decoration: none;
-      transition: background 0.3s;
+
+    /* Glow effects */
+    .glow-text {
+      text-shadow: 0 0 10px rgba(139, 92, 246, 0.8),
+                   0 0 20px rgba(139, 92, 246, 0.6),
+                   0 0 30px rgba(139, 92, 246, 0.4);
     }
-    .btn:hover {
-      background-color: #0056b3;
+
+    .glow-box {
+      box-shadow: 0 0 20px rgba(139, 92, 246, 0.3),
+                  0 0 40px rgba(139, 92, 246, 0.2);
+    }
+
+    .glow-button {
+      box-shadow: 0 0 15px rgba(236, 72, 153, 0.5),
+                  0 0 30px rgba(236, 72, 153, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .glow-button:hover {
+      box-shadow: 0 0 25px rgba(236, 72, 153, 0.8),
+                  0 0 50px rgba(236, 72, 153, 0.5);
+      transform: translateY(-2px) scale(1.05);
+    }
+
+    /* Fruit card animations */
+    .fruit-card {
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .fruit-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(45deg, transparent, rgba(139, 92, 246, 0.1), transparent);
+      transform: rotate(45deg);
+      transition: all 0.6s;
+    }
+
+    .fruit-card:hover::before {
+      left: 100%;
+    }
+
+    .fruit-card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 10px 40px rgba(139, 92, 246, 0.4);
+    }
+
+    /* Pulse animation */
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+
+    .pulse-slow {
+      animation: pulse 3s ease-in-out infinite;
+    }
+
+    /* Floating animation */
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+
+    .float-animation {
+      animation: float 3s ease-in-out infinite;
+    }
+
+    /* Star rating */
+    .star {
+      color: #fbbf24;
+      filter: drop-shadow(0 0 3px rgba(251, 191, 36, 0.8));
+    }
+
+    /* Feature badge */
+    .feature-badge {
+      background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
+      border: 2px solid rgba(139, 92, 246, 0.5);
+    }
+
+    /* Smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 640px) {
+      .hero-title {
+        font-size: 2.5rem;
+      }
     }
   </style>
 </head>
-<body>
-  <div class="container">
-    <img src="brawl_stars_mod.png" alt="Brawl Stars Mod">
-    <h1>BRAWL STARS MOD</h1>
-    <p>Download the hacked version of Brawl Stars now and unlock all features for free!</p>
-    <a href="#" class="btn">Get Started</a>
-  </div>
+<body class="bg-animated">
+  
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center px-4 py-12 relative overflow-hidden">
+    <!-- Decorative elements -->
+    <div class="absolute top-20 left-10 w-32 h-32 bg-purple-600 rounded-full opacity-20 blur-3xl pulse-slow"></div>
+    <div class="absolute bottom-20 right-10 w-40 h-40 bg-pink-600 rounded-full opacity-20 blur-3xl pulse-slow" style="animation-delay: 1.5s;"></div>
+    
+    <div class="max-w-6xl mx-auto text-center relative z-10">
+      <!-- Logo/Title -->
+      <div class="float-animation mb-8">
+        <h1 class="hero-title text-6xl md:text-7xl lg:text-8xl font-black orbitron glow-text mb-4 bg-gradient-to-r from-purple-400 via-pink-500 to-purple-600 bg-clip-text text-transparent">
+          BLOX FRUITS
+        </h1>
+        <div class="inline-block px-6 py-2 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full text-xl md:text-2xl font-bold glow-box">
+          MOD APK
+        </div>
+      </div>
+
+      <!-- Trust indicators -->
+      <div class="flex flex-wrap items-center justify-center gap-6 mb-8">
+        <div class="flex items-center gap-1">
+          <span class="star text-2xl">⭐</span>
+          <span class="star text-2xl">⭐</span>
+          <span class="star text-2xl">⭐</span>
+          <span class="star text-2xl">⭐</span>
+          <span class="star text-2xl">⭐</span>
+        </div>
+        <div class="text-xl md:text-2xl font-bold text-purple-300">
+          100K+ Downloads
+        </div>
+      </div>
+
+      <!-- Hero description -->
+      <p class="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed">
+        Unlock unlimited powers, get free fruits, and dominate the seas with the ultimate Blox Fruits experience!
+      </p>
+
+      <!-- CTA Button -->
+      <a href="#offer" class="inline-block px-12 py-5 bg-gradient-to-r from-pink-600 to-purple-600 rounded-full text-2xl md:text-3xl font-bold orbitron glow-button hover:from-pink-500 hover:to-purple-500 transform transition-all duration-300">
+        DOWNLOAD NOW
+      </a>
+
+      <!-- Secondary info -->
+      <p class="mt-6 text-sm text-gray-400">
+        Free • Safe • Updated Daily
+      </p>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-20 px-4 bg-gradient-to-b from-transparent to-black/30">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl md:text-5xl font-black orbitron text-center mb-4 glow-text">
+        PREMIUM FEATURES
+      </h2>
+      <p class="text-center text-gray-400 mb-16 text-lg">
+        Everything you need to become the strongest pirate
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+        <!-- Feature 1 -->
+        <div class="feature-badge rounded-2xl p-8 text-center glow-box transform hover:scale-105 transition-all duration-300">
+          <div class="text-5xl mb-4">⚡</div>
+          <h3 class="text-2xl font-bold mb-3 orbitron">Unlimited Powers</h3>
+          <p class="text-gray-200">Access all devil fruits and abilities without restrictions</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-badge rounded-2xl p-8 text-center glow-box transform hover:scale-105 transition-all duration-300">
+          <div class="text-5xl mb-4">🍎</div>
+          <h3 class="text-2xl font-bold mb-3 orbitron">Free Fruits</h3>
+          <p class="text-gray-200">Get legendary fruits instantly without grinding</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-badge rounded-2xl p-8 text-center glow-box transform hover:scale-105 transition-all duration-300">
+          <div class="text-5xl mb-4">🗺️</div>
+          <h3 class="text-2xl font-bold mb-3 orbitron">New Maps</h3>
+          <p class="text-gray-200">Explore exclusive locations and hidden treasures</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fruits Grid Section -->
+  <section class="py-20 px-4">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-4xl md:text-5xl font-black orbitron text-center mb-4 glow-text">
+        LEGENDARY FRUITS
+      </h2>
+      <p class="text-center text-gray-400 mb-16 text-lg">
+        Choose your power and dominate the battlefield
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Fruit Card 1 - Dragon -->
+        <div class="fruit-card bg-gradient-to-br from-purple-900/50 to-pink-900/50 backdrop-blur-sm rounded-2xl p-6 border-2 border-purple-500/30">
+          <div class="aspect-square bg-gradient-to-br from-red-600 to-orange-600 rounded-xl mb-4 flex items-center justify-center text-8xl">
+            🐉
+          </div>
+          <h3 class="text-2xl font-bold orbitron mb-2 text-center">Dragon Fruit</h3>
+          <p class="text-gray-300 text-center mb-4">Mythical Beast Type</p>
+          <a href="#offer" class="block w-full py-3 bg-gradient-to-r from-pink-600 to-purple-600 rounded-lg text-center font-bold text-lg glow-button hover:from-pink-500 hover:to-purple-500">
+            GET NOW
+          </a>
+        </div>
+
+        <!-- Fruit Card 2 - Shadow -->
+        <div class="fruit-card bg-gradient-to-br from-purple-900/50 to-pink-900/50 backdrop-blur-sm rounded-2xl p-6 border-2 border-purple-500/30">
+          <div class="aspect-square bg-gradient-to-br from-purple-900 to-black rounded-xl mb-4 flex items-center justify-center text-8xl">
+            👻
+          </div>
+          <h3 class="text-2xl font-bold orbitron mb-2 text-center">Shadow Fruit</h3>
+          <p class="text-gray-300 text-center mb-4">Legendary Paramecia</p>
+          <a href="#offer" class="block w-full py-3 bg-gradient-to-r from-pink-600 to-purple-600 rounded-lg text-center font-bold text-lg glow-button hover:from-pink-500 hover:to-purple-500">
+            GET NOW
+          </a>
+        </div>
+
+        <!-- Fruit Card 3 - Venom -->
+        <div class="fruit-card bg-gradient-to-br from-purple-900/50 to-pink-900/50 backdrop-blur-sm rounded-2xl p-6 border-2 border-purple-500/30">
+          <div class="aspect-square bg-gradient-to-br from-green-600 to-purple-900 rounded-xl mb-4 flex items-center justify-center text-8xl">
+            ☠️
+          </div>
+          <h3 class="text-2xl font-bold orbitron mb-2 text-center">Venom Fruit</h3>
+          <p class="text-gray-300 text-center mb-4">Legendary Paramecia</p>
+          <a href="#offer" class="block w-full py-3 bg-gradient-to-r from-pink-600 to-purple-600 rounded-lg text-center font-bold text-lg glow-button hover:from-pink-500 hover:to-purple-500">
+            GET NOW
+          </a>
+        </div>
+
+        <!-- Fruit Card 4 - Dough -->
+        <div class="fruit-card bg-gradient-to-br from-purple-900/50 to-pink-900/50 backdrop-blur-sm rounded-2xl p-6 border-2 border-purple-500/30">
+          <div class="aspect-square bg-gradient-to-br from-pink-400 to-purple-600 rounded-xl mb-4 flex items-center justify-center text-8xl">
+            🍩
+          </div>
+          <h3 class="text-2xl font-bold orbitron mb-2 text-center">Dough Fruit</h3>
+          <p class="text-gray-300 text-center mb-4">Legendary Paramecia</p>
+          <a href="#offer" class="block w-full py-3 bg-gradient-to-r from-pink-600 to-purple-600 rounded-lg text-center font-bold text-lg glow-button hover:from-pink-500 hover:to-purple-500">
+            GET NOW
+          </a>
+        </div>
+
+        <!-- Fruit Card 5 - Leopard -->
+        <div class="fruit-card bg-gradient-to-br from-purple-900/50 to-pink-900/50 backdrop-blur-sm rounded-2xl p-6 border-2 border-purple-500/30">
+          <div class="aspect-square bg-gradient-to-br from-yellow-600 to-orange-700 rounded-xl mb-4 flex items-center justify-center text-8xl">
+            🐆
+          </div>
+          <h3 class="text-2xl font-bold orbitron mb-2 text-center">Leopard Fruit</h3>
+          <p class="text-gray-300 text-center mb-4">Mythical Beast Type</p>
+          <a href="#offer" class="block w-full py-3 bg-gradient-to-r from-pink-600 to-purple-600 rounded-lg text-center font-bold text-lg glow-button hover:from-pink-500 hover:to-purple-500">
+            GET NOW
+          </a>
+        </div>
+
+        <!-- Fruit Card 6 - Spirit -->
+        <div class="fruit-card bg-gradient-to-br from-purple-900/50 to-pink-900/50 backdrop-blur-sm rounded-2xl p-6 border-2 border-purple-500/30">
+          <div class="aspect-square bg-gradient-to-br from-blue-400 to-cyan-600 rounded-xl mb-4 flex items-center justify-center text-8xl">
+            ✨
+          </div>
+          <h3 class="text-2xl font-bold orbitron mb-2 text-center">Spirit Fruit</h3>
+          <p class="text-gray-300 text-center mb-4">Legendary Paramecia</p>
+          <a href="#offer" class="block w-full py-3 bg-gradient-to-r from-pink-600 to-purple-600 rounded-lg text-center font-bold text-lg glow-button hover:from-pink-500 hover:to-purple-500">
+            GET NOW
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Section -->
+  <section class="py-20 px-4 bg-gradient-to-b from-transparent to-black/50">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl md:text-5xl font-black orbitron mb-6 glow-text">
+        READY TO DOMINATE?
+      </h2>
+      <p class="text-xl text-gray-300 mb-10">
+        Join thousands of players who are already enjoying unlimited powers
+      </p>
+      <a href="#offer" class="inline-block px-16 py-6 bg-gradient-to-r from-pink-600 to-purple-600 rounded-full text-2xl md:text-3xl font-bold orbitron glow-button hover:from-pink-500 hover:to-purple-500 transform transition-all duration-300">
+        GET MOD APK
+      </a>
+      <div class="mt-8 flex items-center justify-center gap-2">
+        <span class="star text-xl">⭐</span>
+        <span class="star text-xl">⭐</span>
+        <span class="star text-xl">⭐</span>
+        <span class="star text-xl">⭐</span>
+        <span class="star text-xl">⭐</span>
+        <span class="ml-3 text-gray-400">Rated 5/5 by 100K+ users</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Disclaimer Section -->
+  <section class="py-12 px-4 bg-black/30">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="text-sm text-gray-500 leading-relaxed">
+        ⚠️ <strong>Disclaimer:</strong> This is for entertainment purposes only. Not affiliated with, endorsed by, or connected to Roblox Corporation or the official Blox Fruits game. All trademarks and copyrights belong to their respective owners. Use at your own risk.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-4 bg-black/50 border-t border-purple-900/30">
+    <div class="max-w-6xl mx-auto text-center">
+      <p class="text-gray-400 mb-3">
+        &copy; 2025 Blox Fruits Mod APK. All rights reserved.
+      </p>
+      <div class="flex flex-wrap justify-center gap-6 text-sm">
+        <a href="#privacy" class="text-purple-400 hover:text-purple-300 transition-colors">Privacy Policy</a>
+        <a href="#terms" class="text-purple-400 hover:text-purple-300 transition-colors">Terms of Service</a>
+        <a href="#contact" class="text-purple-400 hover:text-purple-300 transition-colors">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>
